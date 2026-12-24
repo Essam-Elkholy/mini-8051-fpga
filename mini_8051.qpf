@@ -1,0 +1,6 @@
+QUARTUS_VERSION = "13.0"
+DATE = "02:30:00  December 21, 2026"
+
+PROJECT_REVISION = "mini_8051"
+PROJECT_REVISION = "board_sanity_test"
+PROJECT_REVISION = "lcd_test"

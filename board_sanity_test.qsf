@@ -1,0 +1,112 @@
+set_global_assignment -name FAMILY "Cyclone III"
+set_global_assignment -name DEVICE EP3C120F780C7
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION "13.0 SP1"
+set_global_assignment -name LAST_QUARTUS_VERSION 13.1
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
+set_global_assignment -name NOMINAL_CORE_SUPPLY_VOLTAGE 1.2V
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "2.5 V"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_WEAK_PULLUP "AS INPUT TRI-STATED"
+set_global_assignment -name TOP_LEVEL_ENTITY board_sanity_test
+
+set_global_assignment -name VERILOG_FILE tests/board_sanity_test.v
+set_global_assignment -name VERILOG_FILE rtl/seg7_display.v
+set_global_assignment -name SDC_FILE constraints/mini_8051.sdc
+
+set_location_assignment PIN_AH15 -to clk_50m
+set_instance_assignment -name IO_STANDARD "1.8 V" -to clk_50m
+
+set_location_assignment PIN_T21  -to cpu_reset_n
+set_instance_assignment -name IO_STANDARD "2.5 V" -to cpu_reset_n
+
+set_location_assignment PIN_AD7  -to pb[0]
+set_location_assignment PIN_AC12 -to pb[1]
+set_location_assignment PIN_AH3  -to pb[2]
+set_location_assignment PIN_AA12 -to pb[3]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to pb[0]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to pb[1]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to pb[2]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to pb[3]
+
+set_location_assignment PIN_AC14 -to sw[0]
+set_location_assignment PIN_AD18 -to sw[1]
+set_location_assignment PIN_AG23 -to sw[2]
+set_location_assignment PIN_AC19 -to sw[3]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to sw[0]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to sw[1]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to sw[2]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to sw[3]
+
+set_location_assignment PIN_AD15 -to led[0]
+set_location_assignment PIN_AE20 -to led[1]
+set_location_assignment PIN_AF18 -to led[2]
+set_location_assignment PIN_AD19 -to led[3]
+set_location_assignment PIN_AE15 -to led[4]
+set_location_assignment PIN_AC17 -to led[5]
+set_location_assignment PIN_AG19 -to led[6]
+set_location_assignment PIN_AF19 -to led[7]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to led[0]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to led[1]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to led[2]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to led[3]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to led[4]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to led[5]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to led[6]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to led[7]
+
+set_location_assignment PIN_AD5  -to seg[0]
+set_location_assignment PIN_A3   -to seg[1]
+set_location_assignment PIN_C4   -to seg[2]
+set_location_assignment PIN_D4   -to seg[3]
+set_location_assignment PIN_E5   -to seg[4]
+set_location_assignment PIN_D5   -to seg[5]
+set_location_assignment PIN_AE6  -to seg[6]
+set_location_assignment PIN_AD4  -to seg[7]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to seg[0]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to seg[1]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to seg[2]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to seg[3]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to seg[4]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to seg[5]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to seg[6]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to seg[7]
+
+set_location_assignment PIN_B3   -to dig[0]
+set_location_assignment PIN_C5   -to dig[1]
+set_location_assignment PIN_E4   -to dig[2]
+set_location_assignment PIN_C3   -to dig[3]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to dig[0]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to dig[1]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to dig[2]
+set_instance_assignment -name IO_STANDARD "1.8 V" -to dig[3]
+
+set_location_assignment PIN_G19  -to seg_extra
+set_instance_assignment -name IO_STANDARD "1.8 V" -to seg_extra
+
+set_location_assignment PIN_AA4  -to lcd_data[0]
+set_location_assignment PIN_AD1  -to lcd_data[1]
+set_location_assignment PIN_V8   -to lcd_data[2]
+set_location_assignment PIN_AB5  -to lcd_data[3]
+set_location_assignment PIN_AE2  -to lcd_data[4]
+set_location_assignment PIN_V5   -to lcd_data[5]
+set_location_assignment PIN_V6   -to lcd_data[6]
+set_location_assignment PIN_AB3  -to lcd_data[7]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_data[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_data[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_data[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_data[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_data[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_data[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_data[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_data[7]
+
+set_location_assignment PIN_D27  -to lcd_rs
+set_location_assignment PIN_AC4  -to lcd_rw
+set_location_assignment PIN_AC24 -to lcd_e
+set_location_assignment PIN_AB24 -to lcd_guard
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_rs
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_rw
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_e
+set_instance_assignment -name IO_STANDARD "2.5 V" -to lcd_guard

@@ -1,0 +1,15 @@
+# Quartus
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+*.qws
+*_assignment_defaults.qdf
+*.bak
+
+# Simulation
+work/
+transcript
+*.vvp
+*.vcd
+*.wlf
